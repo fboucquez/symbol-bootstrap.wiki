@@ -9,7 +9,7 @@ To install the latest pre-release alpha, run:
 ```
 npm install -g symbol-bootstrap@alpha
 ```
-This allows the community to test a feature before a full official release. 
+This allows the community to test a feature before a full version-increase release. 
 
 Alpha pre-releases don't increase the artifact version.
 
