@@ -1,6 +1,4 @@
-# Releases
-
-## Alpha pre-releases
+# Alpha pre-releases
 
 Every time the **dev** branch is updated, for example, once a feature or bug pull request has been merged, GitHub actions will automatically push an alpha artifact into the [NPM repository](https://www.npmjs.com/package/symbol-bootstrap).
 
@@ -13,7 +11,7 @@ This allows the community to test a feature before a full version-increase relea
 
 Alpha pre-releases don't increase the artifact version.
 
-## Regular releases
+# Regular releases
 
 Once the **dev** branch has enough well tested features that can be released, the process to release is the following:
 
@@ -55,7 +53,7 @@ To install the latest release, run:
 npm install -g symbol-bootstrap
 ```
 
-## HotFix releases
+# HotFix releases
 
 If the **dev** branch has some features that are not ready to be released yet, and there is a critical bug to be fixed in prod. You need to: 
 
