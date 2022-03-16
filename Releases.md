@@ -31,11 +31,11 @@ git push origin dev:main
 ``` 
 Use fast-forward if possible. Be sure **main** is up-to-date with **dev**.
 
-3. Release using GitHub Actions:
+3. Release using [GitHub Actions](https://github.com/fboucquez/symbol-bootstrap/actions/workflows/release.yml):
 
 Go to [the release](https://github.com/fboucquez/symbol-bootstrap/actions/workflows/release.yml) workflow. Click on `Run Workflow`, select the `main` branch and run it.
 
-4. Review and release in GitHub Releases:
+4. Review and release in [GitHub Releases](https://github.com/fboucquez/symbol-bootstrap/releases):
 
 The workflow action should have created a draft release. Review the subject, update the body and click release.
 
@@ -64,12 +64,12 @@ If the **dev** branch has some features that are not ready to be released yet, a
 2. Review Changelog:
 
 Add or review a changelog line into **main** branch latest [CHANGELOG.md](https://github.com/fboucquez/symbol-bootstrap/blob/dev/CHANGELOG.md)
-`
-3. Release using GitHub Actions:
+
+3. Release using [GitHub Actions](https://github.com/fboucquez/symbol-bootstrap/actions/workflows/release.yml):
 
 Go to [the release](https://github.com/fboucquez/symbol-bootstrap/actions/workflows/release.yml) workflow. Click on `Run Workflow`, select the `main` branch and run it.
 
-4. Review and release in GitHub Releases:
+4. Review and release in [GitHub Releases](https://github.com/fboucquez/symbol-bootstrap/releases):
 
 The workflow action should have created a draft release. Review the subject, update the body and click release.
 
